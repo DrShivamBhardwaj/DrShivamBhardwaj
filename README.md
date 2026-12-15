@@ -1,16 +1,21 @@
-## Hi there 👋
+# Shivam Bhardwaj
 
-<!--
-**DrShivamBhardwaj/DrShivamBhardwaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistant Professor, [United Institute of Management, Prayagraj](https://www.united.ac.in/uim/academics.html#dept-mca) · PhD scholar at Invertis University, Bareilly
 
-Here are some ideas to get you started:
+[Google Scholar](https://scholar.google.com/citations?user=hEaEqPQAAAAJ) · [ORCID](https://orcid.org/0009-0005-4554-7397) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59680436700) · [LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-68873b184/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Wireless sensor networks
+
+I study how a network can keep sensor readings up to date on a limited energy budget. Two decisions guide my research. When should a sensor transmit actively, and when can it send data by reflecting a radio signal? Which nodes should collect and forward readings for their neighbours?
+
+| Research question | Selected publication |
+| --- | --- |
+| How does the content of a reading affect transmission scheduling? | [Content-Aware Information Freshness with Energy-Aware Hybrid Active and Backscatter Scheduling for Ambient IoT Sensor Networks](https://doi.org/10.1016/j.array.2026.101539) · *Array*, 2026 |
+| How can an optimization algorithm select cluster heads? | [Adaptive discrete clustering based whale optimization for energy efficient cluster head selection in internet of things-enabled wireless sensor networks](https://doi.org/10.1007/s44291-026-00317-5) · *Discover Electronics*, 2026 |
+| Which clustering strategies reduce energy use? | [Advanced Energy-Efficient Clustering Protocols for IoT-based Wireless Sensor Networks: A Review and Future Direction](https://doi.org/10.1109/icicat68430.2025.11414566) · *ICICAT 2025* |
+
+## Teaching and academic service
+
+I teach computer applications and mentor undergraduate students. I wrote *Internet of Things* (SIPH, 2024). I also chaired a session at ICICAT 2024 and reviewed submissions for CISCT 2024.
+
+For research discussions about ambient IoT or energy-efficient communication, [contact me on LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-68873b184/).
