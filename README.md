@@ -22,6 +22,8 @@ For research discussions about ambient IoT or energy-efficient communication, [c
 
 ## Academic profiles
 
+On 16 December 2026, [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) listed 10 of my publications and [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) listed 9. The lists overlap. [Search my publications by title or DOI](https://drshivambhardwaj.github.io/#publications).
+
 [Browse the interactive directory](https://drshivambhardwaj.github.io/#profiles) · [Academic CV](https://drshivambhardwaj.github.io/Shivam_Bhardwaj_CV.pdf)
 
 | Platform | Public identifier | Details |
@@ -32,12 +34,12 @@ For research discussions about ambient IoT or energy-efficient communication, [c
 | [GitHub](https://github.com/DrShivamBhardwaj) | DrShivamBhardwaj | Source code and simulations |
 | [LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-68873b184/) | shivam-bhardwaj-68873b184 | Professional updates and invitations |
 | [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59680436700) | 59680436700 | Scopus author record |
-| [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) | RTO-0013-2026 | Web of Science ResearcherID |
-| [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) | 756432 | Indian academic expert directory |
-| [OSF](https://osf.io/pb65q/) | pb65q | Open Science Framework profile |
-| [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) | ShivamBhardwaj1166956 | IEEE professional network |
+| [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) | RTO-0013-2026 | ResearcherID and publication list |
+| [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) | 756432 | Publications, teaching appointment and degrees |
+| [OSF](https://osf.io/pb65q/) | pb65q | ORCID, education and employment |
+| [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) | ShivamBhardwaj1166956 | Research interests and professional network |
 | [Academia.edu](https://independent.academia.edu/ShivamBhardwaj237) | ShivamBhardwaj237 | Academic networking and biography |
-| [Figshare](https://figshare.com/authors/Shivam_Bhardwaj/26661406) | 26661406 | Research data profile |
+| [Figshare](https://figshare.com/authors/Shivam_Bhardwaj/26661406) | 26661406 | Research biography and institutional affiliation |
 | [Semantic Scholar · author record](https://www.semanticscholar.org/author/Shivam-Bhardwaj/2358250504) | 2358250504 | Author record. Check individual papers for namesakes. |
 | [Zenodo · ORCID search](https://zenodo.org/search?q=%220009-0005-4554-7397%22) | ORCID search | Find deposits by ORCID. Results may be empty. |
 | [YouTube](https://www.youtube.com/@TechTrends1) | @TechTrends1 | Lectures and worked examples |
