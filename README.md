@@ -22,6 +22,25 @@ For research discussions about ambient IoT or energy-efficient communication, [c
 
 ## Academic profiles
 
-[ResearchGate](https://www.researchgate.net/profile/Shivam-Bhardwaj-31) · [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) · [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) · [OSF](https://osf.io/pb65q/) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) · [Academia.edu](https://independent.academia.edu/ShivamBhardwaj237) · [Figshare](https://figshare.com/authors/Shivam_Bhardwaj/26661406)
+[Browse the interactive directory](https://drshivambhardwaj.github.io/#profiles) · [Academic CV](https://drshivambhardwaj.github.io/Shivam_Bhardwaj_CV.pdf)
 
-[Semantic Scholar · author record](https://www.semanticscholar.org/author/Shivam-Bhardwaj/2358250504) · [Zenodo · ORCID search](https://zenodo.org/search?q=%220009-0005-4554-7397%22) · [YouTube](https://www.youtube.com/@TechTrends1) · [Instagram](https://www.instagram.com/prayagibhaiya/) · [Facebook](https://www.facebook.com/00shivambhardwaj/)
+| Platform | Public identifier | Details |
+| --- | --- | --- |
+| [ORCID](https://orcid.org/0009-0005-4554-7397) | 0009-0005-4554-7397 | Research identity and publications |
+| [Google Scholar](https://scholar.google.com/citations?user=hEaEqPQAAAAJ) | hEaEqPQAAAAJ | Citations and publication history |
+| [ResearchGate](https://www.researchgate.net/profile/Shivam-Bhardwaj-31) | Shivam-Bhardwaj-31 | Research updates and collaboration |
+| [GitHub](https://github.com/DrShivamBhardwaj) | DrShivamBhardwaj | Source code and simulations |
+| [LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-68873b184/) | shivam-bhardwaj-68873b184 | Professional updates and invitations |
+| [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59680436700) | 59680436700 | Scopus author record |
+| [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) | RTO-0013-2026 | Web of Science ResearcherID |
+| [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) | 756432 | Indian academic expert directory |
+| [OSF](https://osf.io/pb65q/) | pb65q | Open Science Framework profile |
+| [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) | ShivamBhardwaj1166956 | IEEE professional network |
+| [Academia.edu](https://independent.academia.edu/ShivamBhardwaj237) | ShivamBhardwaj237 | Academic networking and biography |
+| [Figshare](https://figshare.com/authors/Shivam_Bhardwaj/26661406) | 26661406 | Research data profile |
+| [Semantic Scholar · author record](https://www.semanticscholar.org/author/Shivam-Bhardwaj/2358250504) | 2358250504 | Author record. Check individual papers for namesakes. |
+| [Zenodo · ORCID search](https://zenodo.org/search?q=%220009-0005-4554-7397%22) | ORCID search | Find deposits by ORCID. Results may be empty. |
+| [YouTube](https://www.youtube.com/@TechTrends1) | @TechTrends1 | Lectures and worked examples |
+| [Instagram](https://www.instagram.com/prayagibhaiya/) | @prayagibhaiya | Instagram profile |
+| [Facebook](https://www.facebook.com/00shivambhardwaj/) | 00shivambhardwaj | Facebook profile |
+| [UIM · MCA](https://www.united.ac.in/uim/academics.html#dept-mca) | UIM · Prayagraj | Department of Computer Application |
