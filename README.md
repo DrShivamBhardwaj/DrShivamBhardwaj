@@ -18,6 +18,8 @@ I study how a network can keep sensor readings up to date on a limited energy bu
 
 I teach computer applications and mentor undergraduate students. I wrote *Internet of Things* (SIPH, 2024). I also chaired a session at ICICAT 2024 and reviewed submissions for CISCT 2024.
 
+As a Resource Person for the CBSE Centre of Excellence, Prayagraj, I delivered [13 teacher training programmes over 16 days](https://drshivambhardwaj.github.io/Shivam_Bhardwaj_CV.pdf#page=4) between May 2024 and December 2026. I completed the ISTM and CBSE Training of Trainers certification in November 2024.
+
 For research discussions about ambient IoT or energy-efficient communication, [contact me on LinkedIn](https://www.linkedin.com/in/shivam-bhardwaj-68873b184/).
 
 ## Academic profiles
@@ -37,7 +39,7 @@ On 16 December 2026, [Web of Science](https://www.webofscience.com/wos/author/re
 | [Web of Science](https://www.webofscience.com/wos/author/record/RTO-0013-2026) | RTO-0013-2026 | ResearcherID and publication list |
 | [VIDWAN](https://vidwan.inflibnet.ac.in/profile/756432) | 756432 | Publications, teaching appointment and degrees |
 | [OSF](https://osf.io/pb65q/) | pb65q | ORCID, education and employment |
-| [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) | ShivamBhardwaj1166956 | Research interests and professional network |
+| [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956) | ShivamBhardwaj1166956 | IEEE professional network. Sign-in required. |
 | [Academia.edu](https://independent.academia.edu/ShivamBhardwaj237) | ShivamBhardwaj237 | Academic networking and biography |
 | [Figshare](https://figshare.com/authors/Shivam_Bhardwaj/26661406) | 26661406 | Research biography and institutional affiliation |
 | [Semantic Scholar · author record](https://www.semanticscholar.org/author/Shivam-Bhardwaj/2358250504) | 2358250504 | Author record. Check individual papers for namesakes. |
